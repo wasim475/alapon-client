@@ -2,6 +2,7 @@ import { TextField, Grid,Button } from "@mui/material";
 
 import loginImage from "../../../assets/images/loginImage.jpeg";
 import Heading from "../../../components/Heading";
+import { Link } from 'react-router-dom';
 
 const Registration = () => {
   return (
@@ -18,6 +19,9 @@ const Registration = () => {
               <TextField id="outlined-basic" label="Email" variant="outlined" />
               <TextField id="outlined-basic" label="Password" variant="outlined" />
               <Button variant="contained">Register</Button>
+              <div>
+                <p>Already have an account? <Link className="text-blue-600" to="/login">Login</Link></p>
+              </div>
             </div>
           </div>
         </Grid>
